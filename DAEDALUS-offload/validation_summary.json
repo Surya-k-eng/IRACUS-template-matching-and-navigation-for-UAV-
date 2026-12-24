@@ -1,0 +1,38 @@
+[
+  {
+    "seed": "seed1",
+    "frame": "best1.png",
+    "matches": 17,
+    "quality": 0.2347,
+    "coord": [
+      3.3,
+      1.8,
+      0
+    ],
+    "validation": "evaluation_output/seed1_vs_best1.png"
+  },
+  {
+    "seed": "seed2",
+    "frame": "best2.png",
+    "matches": 22,
+    "quality": 0.2085,
+    "coord": [
+      0.31,
+      20.2,
+      0
+    ],
+    "validation": "evaluation_output/seed2_vs_best2.png"
+  },
+  {
+    "seed": "seed3",
+    "frame": "best3.png",
+    "matches": 15,
+    "quality": 0.2234,
+    "coord": [
+      3.85,
+      5.05,
+      0
+    ],
+    "validation": "evaluation_output/seed3_vs_best3.png"
+  }
+]

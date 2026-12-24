@@ -21,3 +21,10 @@ loftr_locks/
 
 # Media
 *.mp4
+
+DAEDALUS-offload/runs/
+
+DAEDALUS-offload/frame/
+DAEDALUS-offload/seed_frames/
+DAEDALUS-offload/evaluation_output/
+DAEDALUS-offload/locked_images/

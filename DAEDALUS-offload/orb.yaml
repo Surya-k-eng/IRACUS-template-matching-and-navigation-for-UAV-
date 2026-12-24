@@ -1,0 +1,50 @@
+paths:
+  video_path: /home/admin/Desktop/cam/Benchmarker/test.mp4
+  seed_dir: /home/seed
+  output_folder: output_screenshots
+  log_folder: run_logs
+
+detection:
+  template_threshold: 0.13
+  orb_confirm_threshold: 5
+  orb_ratio_test: 0.75
+  orb_features: 1500
+  scales: [0.42, 0.47, 0.52]
+  zoom_pad: 45
+  roi_pad: 120
+  lost_expand: 3
+  canny_low: 50
+  canny_high: 150
+  phase_min_resp: 0.005
+  pyramid_levels: 2
+  pyramid_coarse_thresh: 0.15
+  pyramid_refine_pad: 30
+  phase_refresh_frames: 15
+  match_128_threshold: 0.25
+  centred_threshold: 20
+  solid_lock_frames: 5
+  homography_inliers: 4
+  akaze_verify_frames: 20
+  sift_features: 1000
+  desc_dist_thresh: 100.0      # was 80 — ORB distances are naturally high
+  inlier_ratio_thresh: 0.25    # was 0.35 — too strict for real scenes
+  scale_min: 0.1               # was 0.2
+  scale_max: 8.0
+  tmpl_thresh: 0.35 
+  min_inliers: 3 
+  solid_frames: 3                # keep as is, or lower to 2 for faster lock
+
+
+processing:
+  frame_step: 2
+  max_workers: 4
+
+display:
+  display_scale: 0.65
+  ref_display_width: 110
+  lock_color: [0, 0, 255]
+  search_color: [0, 255, 0]
+
+run_meta:
+  experiment_name: pi5_orb_baseline
+  notes: Baseline test
